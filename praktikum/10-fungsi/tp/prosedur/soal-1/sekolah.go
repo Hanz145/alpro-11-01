@@ -1,11 +1,7 @@
 package main
-
-import (
-	"fmt"
-)
+import "fmt"
 
 const NMAX int = 1001
-
 type tabMurid [NMAX]string
 
 func cariMurid(T tabMurid, n int, nama string, posisi *int, ketemu *bool) {

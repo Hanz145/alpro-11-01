@@ -1,11 +1,7 @@
 package main
-
-import (
-	"fmt"
-)
+import "fmt"
 
 const NMAX int = 1000
-
 type penduduk struct {
 	nama  string
 	tahun int

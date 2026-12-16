@@ -1,8 +1,5 @@
 package main
-
-import (
-	"fmt"
-)
+import "fmt"
 
 const NMAX int = 100
 
