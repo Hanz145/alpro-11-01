@@ -187,10 +187,10 @@ func main() {
 }
 ```
 ##### Output
-![Screenshot Output Unguided](https://github.com/Hanz145/alpro-11-01/blob/main/praktikum/10-fungsi/unguided/fungsi/z.%20output.png?raw=true)
+![Screenshot Output Unguided](https://github.com/Hanz145/alpro-11-01/blob/main/praktikum/10-fungsi/unguided/fungsi/z.output.png?raw=true)
 
 #### Deskripsi
-Program ini adalah berfungsi untuk mengecek apakah tanggal yang dimasukan adalah vallid atau tidak
+Program ini mencari NIM tertentu di dalam array. Prosedur `cariNIM` mencari posisi NIM dan menyimpan indeksnya melalui parameter pointer `idx`; jika NIM tidak ditemukan, nilainya tetap `-1`. Jika ditemukan, program meminta NIM pengganti, mengubah data melalui `ubahNIM`, lalu menampilkan seluruh daftar dengan `cetak`. Dalam Go, ketiganya merupakan fungsi yang tidak memiliki nilai hasil (*result*); dalam pembagian fungsi dan prosedur pada praktikum, ketiganya berperan sebagai prosedur karena melakukan aksi tanpa mengembalikan nilai secara langsung [1].
 
 ### 2.  gempa.go (prosedur)
 ```go
@@ -268,8 +268,8 @@ func main() {
 ![Screenshot Output Unguided](https://github.com/Hanz145/alpro-11-01/blob/main/praktikum/10-fungsi/unguided/prosedur/z.output.png?raw=true)
 
 #### Deskripsi
-Program ini berfungsi untuk memberikan harga tiket sesuai kriteria yang di inginkan penumpang.
+Program ini mengolah data gempa yang dimasukkan, lalu menampilkan kategori setiap gempa, rata-rata magnitudo, data gempa terkuat, dan jumlah gempa berkategori “Besar”. Fungsi `kategori`, `rataMagnitudo`, `idxTerkuat`, dan `hitungKategori` masing-masing mengembalikan hasil berupa kategori, nilai rata-rata, indeks gempa terkuat, dan jumlah gempa. Karena fungsi-fungsi tersebut memiliki nilai hasil, program ini menggunakan fungsi dalam pengertian materi praktikum. Secara teknis, Go menyebut keduanya sebagai fungsi; fungsi yang tidak memiliki daftar nilai hasil tidak mengembalikan nilai [1].
 
 ## Referensi
-1. The Go Authors. (2024). The Go Programming Language Specification. Diakses melalui https://go.dev/ref/spec
+1. The Go Authors. (2024). *The Go Programming Language Specification*, bagian “Function declarations”. Diakses melalui https://go.dev/ref/spec#Function_declarations
 <!-- Tambahkan nomor referensi berikutnya sesuai kebutuhan -->
