@@ -4,48 +4,44 @@ import "fmt"
 
 const NMAX int = 2002
 
-type tabKode [NMAX]int
+type tabNIM [NMAX]int
 
-func cariKode(T tabKode, n, x int, idx *int) {
+func cariNIM(T tabNIM, n, x int, idx *int) {
 	*idx = -1
-	i := 0
-	for i < n && *idx == -1 {
+	for i := 0; i < n && *idx == -1; i++ {
 		if T[i] == x {
 			*idx = i
 		}
-		i++
 	}
 }
 
-func ubahKode(T *tabKode, idx, baru int) {
+func ubahNIM(T *tabNIM, idx, baru int) {
 	T[idx] = baru
 }
 
-func cetak(T tabKode, n int) {
+func cetak(T tabNIM, n int) {
 	for i := 0; i < n; i++ {
 		fmt.Println(T[i])
 	}
 }
 
 func main() {
-	var daftar tabKode
-	var n, cari, pengganti, posisiIdx int
-
+	var T tabNIM
+	var n, x, baru, idx int
 	fmt.Scan(&n)
 	for i := 0; i < n; i++ {
-		fmt.Scan(&daftar[i])
+		fmt.Scan(&T[i])
 	}
+	fmt.Scan(&x)
 
-	fmt.Scan(&cari)
-	cariKode(daftar, n, cari, &posisiIdx)
-
-	if posisiIdx != -1 {
-		fmt.Printf("Barang dengan kode %d terdaftar pada posisi ke-%d\n", cari, posisiIdx+1)
-		fmt.Scan(&pengganti)
-		ubahKode(&daftar, posisiIdx, pengganti)
-		fmt.Println("Daftar kode barang setelah terjadi perubahan data:")
-		cetak(daftar, n)
+	cariNIM(T, n, x, &idx)
+	if idx == -1 {
+		fmt.Println("NIM tidak ditemukan dalam sistem")
 	} else {
-		fmt.Println("Kode barang tidak ditemukan dalam sistem")
+		fmt.Scan(&baru)
+		fmt.Printf("Mahasiswa dengan NIM %d terdaftar pada posisi ke-%d\n", x, idx+1)
+		ubahNIM(&T, idx, baru)
+		fmt.Println("Daftar NIM setelah terjadi perubahan data:")
+		cetak(T, n)
 	}
 }
